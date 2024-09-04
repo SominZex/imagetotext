@@ -1,0 +1,14 @@
+.pdf-to-text {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .results {
+    margin-top: 20px;
+  }
+  
+  .results textarea {
+    width: 100%;
+    height: 300px;
+  }
+  

@@ -1,0 +1,32 @@
+/* ImageToText.css */
+.box-p {
+    background: #ddd;
+    height: 100%;
+    padding: 1rem;
+    position: relative;
+  }
+  
+  .box-image {
+    background: coral;
+    height: 100%;
+    padding: 1rem;
+  }
+  
+  input[type="file"] {
+    display: none;
+  }
+  
+  .input-wrapper label {
+    cursor: pointer;
+  }
+  
+  .result p {
+    line-height: 1.5rem;
+    font-size: 1rem;
+  }
+  
+  .loading {
+    font-size: 1.5rem;
+    color: #888;
+  }
+  
