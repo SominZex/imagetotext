@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { createWorker } from 'tesseract.js';
 
+
 function ImageToText() {
   const [selectedImage, setSelectedImage] = useState(null);
   const [textResult, setTextResult] = useState("");
@@ -14,8 +15,8 @@ function ImageToText() {
     const initializeWorker = async () => {
       const newWorker = createWorker();
       await newWorker.load();
-      await newWorker.loadLanguage("eng");
-      await newWorker.initialize("eng");
+      await newWorker.loadLanguage("eng+hin+fra+spa");
+      await newWorker.initialize("eng+hin+fra+spa");
       setWorker(newWorker);
     };
 
